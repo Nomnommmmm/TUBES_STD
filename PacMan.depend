@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1795963109 source:c:\documents\c+\pacman\main.cpp
+	<iostream>
+	"PacMan.h"
+	<conio.h>
+	<cstdlib>
+
+1795962921 c:\documents\c+\pacman\pacman.h
+	<iostream>
+
+1795962886 source:c:\documents\c+\pacman\pacman.cpp
+	"PacMan.h"
+
